@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Priyanshu Sharma 👋
 
-<!--
-**MrCarnage00/MrCarnage00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Information Technology '28 @ BIT Sindri
 
-Here are some ideas to get you started:
+## 👨‍💻 Currently Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Data Structures & Algorithms (Java)
+* Python Programming
+* Web Development (MERN Stack)
+
+## 🚀 Goals
+
+* Become a strong Software Developer
+* Improve Problem Solving Skills
+* Build real-world projects
+* Contribute to Open Source
+
+## 🛠️ Tech Stack
+
+Java • Python • C • HTML • CSS • JavaScript • Git • GitHub
+
+## 📌 Current Focus
+
+* DSA Practice Daily
+* Python Projects
+* Web Development Fundamentals
+
+---
+
+⭐ “Consistency beats intensity”
